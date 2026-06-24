@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لـ بتول 💕 — من راتب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-step="1">
+  <div class="glow-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+  <div class="ambient-overlay" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="hearts-bg" aria-hidden="true"></div>
+  <div class="floating-hearts" id="floating-hearts" aria-hidden="true"></div>
+  <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- الخطوة ١: احزر شو -->
+    <section class="step active" id="step-1">
+      <div class="card intro-card">
+        <p class="eyebrow">كلام من القلب</p>
+        <h1>يا <span class="name love-glow">بتول</span> 💗</h1>
+        <p class="subtitle">راتب كتبلك كلام من قلبو... وما قدر يقولو إلا هون</p>
+        <button class="btn-main pulse" id="guess-btn" type="button">
+          احزري شو؟
+        </button>
+      </div>
+    </section>
+
+    <!-- الخطوة ٢: عبارات الحب -->
+    <section class="step" id="step-2">
+      <div class="card love-card">
+        <h2>هاد اللي بقلب راتب لتوتّة قلبو</h2>
+        <div class="phrases" id="phrases-container"></div>
+        <button class="btn-main" id="next-to-letter" type="button" hidden>
+          كمّلي القراءة 💌
+        </button>
+      </div>
+    </section>
+
+    <!-- الخطوة ٣: رسالة حب -->
+    <section class="step" id="step-3">
+      <div class="card letter-card">
+        <div class="letter-header">
+          <span class="letter-to">لحبيبتي بتول</span>
+          <span class="letter-from">— راتب</span>
+        </div>
+        <div class="letter-body">
+          <p>حبيبتي بتول،</p>
+          <p>
+            أنا راتب، ومن يوم دخلتي بعمري ما عادت الدنيا متل ما كانت. صرت شوف الحلو
+            بعيونك، واسمع الموسيقى بصوتك، وبحس بالدفا بقربك — كأنكِ النور يلي كان
+            ناقص بحياتي.
+          </p>
+          <p>
+            يا بتول، أنتِ مو بس حبيبتي — أنتِ روحي التانية، ضحكتي يلي ما بتطفي،
+            وسبب كل أمل بقلب راتب. بموت فيكِ من قلبي، وبغرام بيحرق وبيعطي دفا بنفس
+            الوقت، وبعشق ما بينوصف بكلام ولا بقصايد.
+          </p>
+          <p>
+            كل ما بفكر فيكِ بضحك لحالي. وكل ما ببعد عنكِ بحس إنو شي غالي ناقصني.
+            يا بتول، أنتِ الحب يلي راتب كان عم يستناه كل عمره، واللي ما رح يضيعو أبداً.
+          </p>
+          <p>
+            وعد من راتب لبتول: رح ضل جنبك بالفرح والزعل، بحميكي بقلبي، وبفرّحك
+            بكل طريقة بعرفها — لأنكِ بتستحقي أحلى حب وأصدق غرام بالدنيا.
+          </p>
+          <p class="signature">بحبّك، بغرامي، وبكل شي فيني،<br><strong>راتب</strong> — للأبد ❤️</p>
+        </div>
+        <button class="btn-main" id="next-to-final" type="button">
+          خطوة أخيرة... 💕
+        </button>
+      </div>
+    </section>
+
+    <!-- الخطوة ٤: السؤال الأخير -->
+    <section class="step" id="step-4">
+      <div class="card final-card">
+        <div class="big-heart">💖</div>
+        <h2>بتول، بتحبيني؟</h2>
+        <p class="final-text">لأني راتب، وبموت فيكِ يا بتول أكتر من أي شي بالدنيا</p>
+        <div class="btn-group">
+          <button class="btn-yes" id="yes-btn" type="button">آه بموت فيكِ! 💕</button>
+          <button class="btn-runaway" id="no-btn" type="button">لا</button>
+        </div>
+        <p class="celebration" id="celebration" hidden>
+          يا أحلى خبر! راتب أكتر واحد محظوظ بالدنيا لإنو بتول معو 🥰
+          <br><span class="forever">قصة حب للأبد... راتب ❤️ بتول</span>
+        </p>
+
+        <div class="couple-scene" id="couple-scene" hidden>
+          <div class="hug-aura"></div>
+          <div class="hug-sparkles" aria-hidden="true">✨</div>
+          <div class="hug-heart-float">💖</div>
+          <div class="couple-wrap">
+            <div class="kiss-center-fx" aria-hidden="true">
+              <span class="kiss-emoji">💋</span>
+              <span class="kiss-word">chu~ 💕</span>
+            </div>
+            <!-- راتب -->
+            <div class="chibi chibi-boy">
+              <span class="chibi-name">راتب</span>
+              <div class="chibi-head">
+                <div class="chibi-hair hair-boy">
+                  <div class="hair-bangs boy-bangs"></div>
+                  <div class="hair-spike s1"></div>
+                  <div class="hair-spike s2"></div>
+                </div>
+                <div class="chibi-face">
+                  <div class="anime-eyes">
+                    <div class="eye">
+                      <div class="eye-white"></div>
+                      <div class="eye-iris boy-iris"></div>
+                      <div class="eye-shine shine-lg"></div>
+                      <div class="eye-shine shine-sm"></div>
+                    </div>
+                    <div class="eye">
+                      <div class="eye-white"></div>
+                      <div class="eye-iris boy-iris"></div>
+                      <div class="eye-shine shine-lg"></div>
+                      <div class="eye-shine shine-sm"></div>
+                    </div>
+                  </div>
+                  <div class="chibi-blush"></div>
+                  <div class="chibi-mouth"></div>
+                  <span class="lip-mark mark-boy" aria-hidden="true">💋</span>
+                </div>
+              </div>
+              <div class="chibi-body">
+                <div class="chibi-arm arm-hug boy-arm"></div>
+                <div class="chibi-outfit outfit-boy">
+                  <div class="hoodie-string l"></div>
+                  <div class="hoodie-string r"></div>
+                </div>
+                <div class="chibi-arm arm-side boy-side"></div>
+              </div>
+              <div class="chibi-legs">
+                <div class="chibi-leg"></div>
+                <div class="chibi-leg"></div>
+              </div>
+            </div>
+            <!-- بتول -->
+            <div class="chibi chibi-girl">
+              <span class="chibi-name">بتول</span>
+              <div class="chibi-head">
+                <div class="chibi-hair hair-girl">
+                  <div class="hair-bangs girl-bangs"></div>
+                  <div class="hair-tail tail-l"></div>
+                  <div class="hair-tail tail-r"></div>
+                  <div class="hair-bow">🎀</div>
+                </div>
+                <div class="chibi-face">
+                  <div class="anime-eyes">
+                    <div class="eye">
+                      <div class="eye-white"></div>
+                      <div class="eye-iris girl-iris"></div>
+                      <div class="eye-shine shine-lg"></div>
+                      <div class="eye-shine shine-sm"></div>
+                    </div>
+                    <div class="eye">
+                      <div class="eye-white"></div>
+                      <div class="eye-iris girl-iris"></div>
+                      <div class="eye-shine shine-lg"></div>
+                      <div class="eye-shine shine-sm"></div>
+                    </div>
+                  </div>
+                  <div class="chibi-blush"></div>
+                  <div class="chibi-mouth"></div>
+                  <span class="lip-mark mark-girl" aria-hidden="true">💋</span>
+                </div>
+              </div>
+              <div class="chibi-body">
+                <div class="chibi-arm arm-side girl-side"></div>
+                <div class="chibi-outfit outfit-girl">
+                  <div class="dress-collar"></div>
+                </div>
+                <div class="chibi-arm arm-hug girl-arm"></div>
+              </div>
+              <div class="chibi-legs">
+                <div class="chibi-leg"></div>
+                <div class="chibi-leg"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
